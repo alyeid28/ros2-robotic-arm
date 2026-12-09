@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<package format="3">
+
+  <name>robotic_arm_control</name>
+  <version>0.0.1</version>
+
+  <description>
+    Kinematics, Jacobian calculations, GUI and ROS 2 trajectory control
+    for the robotic arm.
+  </description>
+
+  <maintainer email="aabdelazizeid@gmail.com">aly</maintainer>
+
+  <license>MIT</license>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>numpy</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>trajectory_msgs</exec_depend>
+  <exec_depend>control_msgs</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>robotic_arm_interfaces</exec_depend>
+  <exec_depend>python3-tk</exec_depend>
+  <exec_depend>python3-serial</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+
+</package>
