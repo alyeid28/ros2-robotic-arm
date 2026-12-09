@@ -1,0 +1,6 @@
+
+This folder contains videos demonstrating:
+
+1. Successful autonomous pick-and-place operation.
+2. Unreachable target rejection.
+3. Gazebo simulation and action feedback.
